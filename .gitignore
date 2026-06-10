@@ -1,0 +1,51 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!src/**/build/
+!gradle-wrapper.jar
+local.properties
+
+# IDE
+.idea/
+*.iml
+.fleet/
+.vscode/
+
+# Kotlin / native
+.kotlin/
+.externalNativeBuild
+.cxx
+
+# Android
+captures/
+release/
+
+# Secrets (never commit)
+google-services.json
+Key/
+*.keystore
+*.jks
+.env
+.env.local
+
+# Xcode / iOS
+iosApp/Pods/
+iosApp/Podfile.lock
+xcuserdata/
+*.xcuserstate
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.cache/
+*.log
+hs_err_pid*

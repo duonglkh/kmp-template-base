@@ -1,0 +1,21 @@
+{
+  "_comment": "Rename this file to google-services.json + fill from Firebase Console. The real file is gitignored.",
+  "project_info": {
+    "project_number": "YOUR_PROJECT_NUMBER",
+    "project_id": "your-project-id",
+    "storage_bucket": "your-project-id.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:YOUR_APP_ID:android:YOUR_HASH",
+        "android_client_info": {
+          "package_name": "com.hidev.kmptemplate.android"
+        }
+      },
+      "api_key": [
+        { "current_key": "YOUR_API_KEY_HERE" }
+      ]
+    }
+  ]
+}

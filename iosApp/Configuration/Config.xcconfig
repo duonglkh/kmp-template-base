@@ -1,0 +1,7 @@
+// Edit these for your project. Don't commit real secrets here —
+// move them to .xcconfig files ignored by git, or use a secrets manager.
+TEAM_ID=
+BUNDLE_ID=com.hidev.kmptemplate.ios
+APP_NAME=KMP Template
+APP_ID=
+SECRET_KEY=
